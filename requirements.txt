@@ -1,0 +1,5 @@
+# Windows COM interface for USB drive detection
+pywin32>=306
+
+# Optional: For cross-platform compatibility
+# psutil>=5.9.0  # Alternative method for system information
